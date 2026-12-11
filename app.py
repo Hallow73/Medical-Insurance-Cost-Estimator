@@ -18,21 +18,6 @@ FEATURES_PATH = "model_features.pkl"
 REF_AVG_NON_SMOKER = 8400
 REF_AVG_SMOKER = 32000
 
-import sys
-import sklearn
-import numpy
-import pandas
-import joblib
-import scipy
-import streamlit as st
-
-st.write("Python:", sys.version)
-st.write("Scikit-learn:", sklearn.__version__)
-st.write("NumPy:", numpy.__version__)
-st.write("Pandas:", pandas.__version__)
-st.write("Joblib:", joblib.__version__)
-st.write("SciPy:", scipy.__version__)
-
 @st.cache_resource
 def load_artifacts():
     if not os.path.exists(MODEL_PATH) or not os.path.exists(FEATURES_PATH):
